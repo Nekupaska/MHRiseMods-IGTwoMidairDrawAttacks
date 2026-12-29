@@ -27,8 +27,13 @@ I am not responsible for whatever happens if you use this mod online.
 
 # Shoutouts
 Nyroe https://www.nexusmods.com/profile/Nyroe/mods?gameId=4095
+
 RedToolkits and Toolkit1314 by 红批 at https://github.com/YANPOP/RedToolkits-BehaviorTreeToolkit1314
+
 Behavior Tree Toolkit by Orca'x at https://github.com/Orcax-1399/behaviorTreeToolKit
+
 Behavior Tree Editor by praydog at https://github.com/praydog/RE-BHVT-Editor
+
 Yun's Modules by YunWulian at https://github.com/yun-wulian/yun_modules
+
 And the Monster Hunter Modding discord.
